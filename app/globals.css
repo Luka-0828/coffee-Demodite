@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Fonts from next/font (variables set in layout.tsx) */
+body {
+  font-family: var(--font-inter);
+}
+
+h1,
+h2,
+h3,
+.fancy-title {
+  font-family: var(--font-playfair);
+  letter-spacing: -0.03em;
+}
